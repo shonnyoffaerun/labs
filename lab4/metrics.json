@@ -1,0 +1,22 @@
+{
+  "train_count": 16,
+  "test_count": 16,
+  "macro_f1_manual": 0.4930555555555555,
+  "macro_f1_asr": 0.41666666666666663,
+  "delta_macro_f1_asr_minus_manual": -0.0763888888888889,
+  "drop_macro_f1_manual_minus_asr": 0.0763888888888889,
+  "category_changes": 3,
+  "correct_to_wrong": 2,
+  "wrong_to_correct": 1,
+  "empty_asr_count": 0,
+  "corpus_wer": 0.13253012048192772,
+  "train_speakers": [
+    "S01"
+  ],
+  "test_speakers": [
+    "S01"
+  ],
+  "all_test_speakers_seen_in_train": true,
+  "speaker_limitation": "Все голоса из test встречались в train, поэтому по данному эксперименту нельзя судить о качестве на новых голосах.",
+  "classifier_limitation": "TF-IDF и логистическая регрессия обучаются только на тексте, не на голосе. Голос влияет на вход через Vosk; Vosk на наших WAV не дообучается."
+}

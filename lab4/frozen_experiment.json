@@ -1,0 +1,467 @@
+{
+  "dataset": [
+    {
+      "clip_id": "V01-payment-A1",
+      "wav_path": "audio/V01-payment-A1.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-payment-A1",
+      "category": "payment",
+      "split": "train",
+      "transcript_manual": "Здравствуйте, произошла чудовищная ошибка: я заказал один товар, а списалось с моей карточки деньги, как за два.",
+      "label": "payment"
+    },
+    {
+      "clip_id": "V01-payment-A2",
+      "wav_path": "audio/V01-payment-A2.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-payment-A2",
+      "category": "payment",
+      "split": "train",
+      "transcript_manual": "Здравствуйте, я вот карточку свою посеял недавно, взял в банк сбегал, заменил сразу же, а банк через вас чет отказывается деньги списывать с новой карточки моей. Что за дела?",
+      "label": "payment"
+    },
+    {
+      "clip_id": "V01-payment-A3",
+      "wav_path": "audio/V01-payment-A3.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-payment-A3",
+      "category": "payment",
+      "split": "train",
+      "transcript_manual": "День добрый, я вот оплатил свой заказ недавно, а у вас в приложении он у меня до сих пор почему-то отображается как не оплаченный, я надеюсь, там всё в порядке? Он ко мне уже едет? Это просто баг система?",
+      "label": "payment"
+    },
+    {
+      "clip_id": "V01-payment-A4",
+      "wav_path": "audio/V01-payment-A4.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-payment-A4",
+      "category": "payment",
+      "split": "train",
+      "transcript_manual": "Алё, здорово, я вроде бы указал свою почту верно, но тем не менее мне на него почему-то не пришел ваш электронный чек. Можно узнать почему?",
+      "label": "payment"
+    },
+    {
+      "clip_id": "V01-payment-B1",
+      "wav_path": "audio/V01-payment-B1.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-payment-B1",
+      "category": "payment",
+      "split": "test",
+      "transcript_manual": "Здравствуйте, у меня сейчас с банком некоторые проблемы имеются. Я бы хотел уточнить, есть ли возможность платить наличкой уже при получении товара?",
+      "label": "payment"
+    },
+    {
+      "clip_id": "V01-payment-B2",
+      "wav_path": "audio/V01-payment-B2.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-payment-B2",
+      "category": "payment",
+      "split": "test",
+      "transcript_manual": "Здраствуйте, мне мой коллега подарил подарочный сертификат в ваш магазин. Аа я пришел, оформил заказ, э, и на этапе оплаты, у меня этот сертификат почему-то не защитывается. Можно как-то решить эту проблему?",
+      "label": "payment"
+    },
+    {
+      "clip_id": "V01-payment-B3",
+      "wav_path": "audio/V01-payment-B3.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-payment-B3",
+      "category": "payment",
+      "split": "test",
+      "transcript_manual": "Извините, вы меня сейчас ограбили или что? У меня с карточки списалось больше денег, чем было отображено в корзине. Можно, пожалуйста, вернуть эти деньги? Или хотя бы объяснить причину этого списания? ",
+      "label": "payment"
+    },
+    {
+      "clip_id": "V01-payment-B4",
+      "wav_path": "audio/V01-payment-B4.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-payment-B4",
+      "category": "payment",
+      "split": "test",
+      "transcript_manual": "Здравствуйте, я уже выбрал себе товар, э, перешел к этапу оплаты, но во время подтверждения платежа, у меня почему-то закрылась страница банка. Можете, пожалуйста, сказать, э, у меня подтвердился платеж, мне ждать свой заказ или что? Или мне нужно перезаказывать его?  ",
+      "label": "payment"
+    },
+    {
+      "clip_id": "V01-delivery-A1",
+      "wav_path": "audio/V01-delivery-A1.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-delivery-A1",
+      "category": "delivery",
+      "split": "train",
+      "transcript_manual": "Здравствуйте, у меня тут такой конфуз случился: меня на работе сегодня задерживают. Имеется ли возможность перенести доставку на другой день когда вам удобно?",
+      "label": "delivery"
+    },
+    {
+      "clip_id": "V01-delivery-A2",
+      "wav_path": "audio/V01-delivery-A2.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-delivery-A2",
+      "category": "delivery",
+      "split": "train",
+      "transcript_manual": "Извините, а какого черта я заказывал… Мой заказ сколько? Трое суток уже назад? Я заказал его трое суток назад! Извините, когда он ко мне приедет? Можете ответить?",
+      "label": "delivery"
+    },
+    {
+      "clip_id": "V01-delivery-A3",
+      "wav_path": "audio/V01-delivery-A3.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-delivery-A3",
+      "category": "delivery",
+      "split": "train",
+      "transcript_manual": "Здраствуте, я заказал эээ доставку на адрес своей квартиры, но этот товар мне нужен скорее на даче. Есть ли у вас возможность доставить этот заказ в деревню? Естественно с дополнительной доплатой?",
+      "label": "delivery"
+    },
+    {
+      "clip_id": "V01-delivery-A4",
+      "wav_path": "audio/V01-delivery-A4.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-delivery-A4",
+      "category": "delivery",
+      "split": "train",
+      "transcript_manual": "День добрый, я как посмотрел в своем приложении, мне уже должен был приехать ваш заказ, ээ, но тем не менее случился некий конфуз и код, в этом приложении не высветился, также он не пришел мне в смс сообщении. Ээ можете, пожалуйста, его назвать, если это в ваших полномочиях?",
+      "label": "delivery"
+    },
+    {
+      "clip_id": "V01-delivery-B1",
+      "wav_path": "audio/V01-delivery-B1.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-delivery-B1",
+      "category": "delivery",
+      "split": "test",
+      "transcript_manual": "День добрый, что это за дела, можете пояснить? ЭЭ, я не получил посылку, тем не менее в приложении курьер отметил, то что он мне её вручил. А можете, пожалуйста, объяснить где курьер, где моя посылка? Мне её ждать сегодня или доставка переносится?",
+      "label": "delivery"
+    },
+    {
+      "clip_id": "V01-delivery-B2",
+      "wav_path": "audio/V01-delivery-B2.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-delivery-B2",
+      "category": "delivery",
+      "split": "test",
+      "transcript_manual": "Здравствуйте, я пришел в назначенный пункт выдачи, в назначенное время скаажем так. По картам он должен быть щас открыт, но он тем неменее закрыт. Можете дать примерные сроки или, если это возможно, сказать то, что он откроется сегодня. ",
+      "label": "delivery"
+    },
+    {
+      "clip_id": "V01-delivery-B3",
+      "wav_path": "audio/V01-delivery-B3.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-delivery-B3",
+      "category": "delivery",
+      "split": "test",
+      "transcript_manual": "Здраствуте, я на ваш сайт вбиваю трек-номер своей посылки, судорожно уже последние дней пять. И она отмечена остывшей, скажем так, на складу, как раз таки дня четыре, наверное из них. А можете сказать, она там застряла или это проблема обмана логистики?",
+      "label": "delivery"
+    },
+    {
+      "clip_id": "V01-delivery-B4",
+      "wav_path": "audio/V01-delivery-B4.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-delivery-B4",
+      "category": "delivery",
+      "split": "test",
+      "transcript_manual": "Ой, здравствуйте. Ээ, меня к ребенку в школу вызывали, я не смогу забрать в оговоренные сроки посылку. Ээ, можете, пожалуйста, уточнить интервал приезда курьера? Возможно можно переназначить это время на немного позже. Вот.",
+      "label": "delivery"
+    },
+    {
+      "clip_id": "V01-return-A1",
+      "wav_path": "audio/V01-return-A1.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-return-A1",
+      "category": "return",
+      "split": "train",
+      "transcript_manual": "пхп, здраствуйте, а, на этого жиртреста, футболка всё-таки не налезла. Можно как-то оформить возврат?",
+      "label": "return"
+    },
+    {
+      "clip_id": "V01-return-A2",
+      "wav_path": "audio/V01-return-A2.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-return-A2",
+      "category": "return",
+      "split": "train",
+      "transcript_manual": "Здравствуйте! Сервиз у вас, как и сервис, прелестны, но, х, на одной чашке я обнаружила трещену. Можете, пожалуйста, объяснить, э, как я могу оформить возврат? ",
+      "label": "return"
+    },
+    {
+      "clip_id": "V01-return-A3",
+      "wav_path": "audio/V01-return-A3.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-return-A3",
+      "category": "return",
+      "split": "train",
+      "transcript_manual": "Yo, Mister Whighte, я вернул свои кроссовки в ваш интернет магазин, а после этого вы уже мне не вернули деньги. Я бы хотел понять причину этого эксцесса.",
+      "label": "return"
+    },
+    {
+      "clip_id": "V01-return-A4",
+      "wav_path": "audio/V01-return-A4.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-return-A4",
+      "category": "return",
+      "split": "train",
+      "transcript_manual": "Здравствуйте, я уже забрал у вас заказ? А,э, распоковал коробку, снял некоторые пленочки даже, но он мне не подходит Скажем так. Э, можно узнать, какой срок возврата? Подхожу ли я под него сейчас? ",
+      "label": "return"
+    },
+    {
+      "clip_id": "V01-return-B1",
+      "wav_path": "audio/V01-return-B1.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-return-B1",
+      "category": "return",
+      "split": "test",
+      "transcript_manual": "Здравствуйте. Я по своей глупости, не глядя, забрал посылку из пункта выдачи, а открыв её дома, я обнаружил то, что там не то, что я заказывал. Можете объяснить как и где мне её имеется возможность вернуть?",
+      "label": "return"
+    },
+    {
+      "clip_id": "V01-return-B2",
+      "wav_path": "audio/V01-return-B2.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-return-B2",
+      "category": "return",
+      "split": "test",
+      "transcript_manual": "Чтобы вернуть доставку, нужен товар в коробке. Товар у меня есть. Я его дам. Коробки у меня нет. Коробку я не дам. ",
+      "label": "return"
+    },
+    {
+      "clip_id": "V01-return-B3",
+      "wav_path": "audio/V01-return-B3.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-return-B3",
+      "category": "return",
+      "split": "test",
+      "transcript_manual": "Добрый день, я бы хотел вернуть ваш товар, но я утерял этикетку для обратной отправки. Возможно ли по чеку, по факту выдачи - вот по этому всему, вернуть посылку, несмотря на этот казус?",
+      "label": "return"
+    },
+    {
+      "clip_id": "V01-return-B4",
+      "wav_path": "audio/V01-return-B4.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-return-B4",
+      "category": "return",
+      "split": "test",
+      "transcript_manual": "День добрый! Я вижу вы одобрили мне заявку на возврат, у меня вот единственный вопрос остался, а, можно ли как-то выбрать способ передачи? И где это обсуждается: в этом чате?",
+      "label": "return"
+    },
+    {
+      "clip_id": "V01-product-A1",
+      "wav_path": "audio/V01-product-A1.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-product-A1",
+      "category": "product",
+      "split": "train",
+      "transcript_manual": "Здравствуйте, я ваш рюкзак собираюсь использовать в довольно экстремальных условиях, э, можете, уточнить, пожалуйста, материал подкладки? ",
+      "label": "product"
+    },
+    {
+      "clip_id": "V01-product-A2",
+      "wav_path": "audio/V01-product-A2.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-product-A2",
+      "category": "product",
+      "split": "train",
+      "transcript_manual": "Доброго времени суток, а я бы хотел уточнить э, размеры стола в сложенном виде. В карточке товара я упоминания этого не увидел.",
+      "label": "product"
+    },
+    {
+      "clip_id": "V01-product-A3",
+      "wav_path": "audio/V01-product-A3.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-product-A3",
+      "category": "product",
+      "split": "train",
+      "transcript_manual": "Приветствую, у меня такой вопрос: у вас в карточке товара указана определенная модель планшета, но, возможно, этот чехол совместим со следующей версией этого планшета? Как я слышал, у них схожие размеры. Может быть мне подойдет и ваш чехол?",
+      "label": "product"
+    },
+    {
+      "clip_id": "V01-product-A4",
+      "wav_path": "audio/V01-product-A4.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-product-A4",
+      "category": "product",
+      "split": "train",
+      "transcript_manual": "Здорова! У меня такой вопрос, если я куртку просто под определенный стиль подбираю, э, мне важно: есть ли у вас в наличии синяя куртка? Потому что на карточке товара я этого немного не заметил. ",
+      "label": "product"
+    },
+    {
+      "clip_id": "V01-product-B1",
+      "wav_path": "audio/V01-product-B1.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-product-B1",
+      "category": "product",
+      "split": "test",
+      "transcript_manual": "Здравствуйте, я у вас заказал электронное устройство и у меня появился вопрос идёт ли в комплекте зарядный кабель и блок питания? Для меня это довольно важный фактор. ",
+      "label": "product"
+    },
+    {
+      "clip_id": "V01-product-B2",
+      "wav_path": "audio/V01-product-B2.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-product-B2",
+      "category": "product",
+      "split": "test",
+      "transcript_manual": "Добрый день! У меня такой вопросик, по недавно прибывшему ко мне, в ручки, контейнеру. Имеется ли возможность мыть его в посудомойке? ",
+      "label": "product"
+    },
+    {
+      "clip_id": "V01-product-B3",
+      "wav_path": "audio/V01-product-B3.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-product-B3",
+      "category": "product",
+      "split": "test",
+      "transcript_manual": "Здравствуйте, у меня вопрос по теме пылесоса. Им будет пользоваться в основном моя жена. И мне важен вес этого этого пылесоса перед его покупкой. Можете его, пожалуйста, уточнить?",
+      "label": "product"
+    },
+    {
+      "clip_id": "V01-product-B4",
+      "wav_path": "audio/V01-product-B4.wav",
+      "speaker_id": "S01",
+      "card_id": "V01-product-B4",
+      "category": "product",
+      "split": "test",
+      "transcript_manual": "Здравствуйте. У меня довольно важный вопрос: есть ли в составе вашего товара шерсть? И в каких процентовках? ",
+      "label": "product"
+    }
+  ],
+  "audio": [
+    {
+      "card_id": "V01-payment-A1",
+      "sha256": "b9f40209e5f3d54d63cf1003fbd75c297066f8a01f9ebea44d7c24626686771a"
+    },
+    {
+      "card_id": "V01-payment-A2",
+      "sha256": "354e9423c79971b4c8a62173c8a61ec1513de5c830e942bb30fd132a66095b4f"
+    },
+    {
+      "card_id": "V01-payment-A3",
+      "sha256": "920768dbe1ae1a86033f163be720de10eda716b1daeda5a30ae11092e953035b"
+    },
+    {
+      "card_id": "V01-payment-A4",
+      "sha256": "d3e6528e0dc7861d161e46559cae6eaa99b1dee676363c011f1ce1ef911765ee"
+    },
+    {
+      "card_id": "V01-payment-B1",
+      "sha256": "aaf046183f189bcb1accf6c3696ac95f9c461d0d65a63a1ba6d886203c22c69d"
+    },
+    {
+      "card_id": "V01-payment-B2",
+      "sha256": "fc84300f2d8a498aeb242b878e41878f452d10d9730983646eda2e6f67e8d17e"
+    },
+    {
+      "card_id": "V01-payment-B3",
+      "sha256": "1a3060fa32b6d166ef9d40e8f63e2635a036eb142e0d5640c5bce9a311377ac4"
+    },
+    {
+      "card_id": "V01-payment-B4",
+      "sha256": "0c3fce446f1bca9bcb000a5569abc47ab29bb9f9435221d6b920b2783e0eabb8"
+    },
+    {
+      "card_id": "V01-delivery-A1",
+      "sha256": "31c50a7a42acc2d2072546fff93d44f2aca653d9b8fa7f6d517f1ff38e55d5aa"
+    },
+    {
+      "card_id": "V01-delivery-A2",
+      "sha256": "e0ac5b9ce44876a85707cb59824f26f1dfaa03773930e7f74ecb9c89945f8ab9"
+    },
+    {
+      "card_id": "V01-delivery-A3",
+      "sha256": "c68f3e080bdd53ef3108193f2671ad304825dac6bb806402081ee302e075a696"
+    },
+    {
+      "card_id": "V01-delivery-A4",
+      "sha256": "1733459c47e777bacc0ab7e1e2a9f948d02b77261f384306486aeb835b96535a"
+    },
+    {
+      "card_id": "V01-delivery-B1",
+      "sha256": "a0bc4d5b419e88a38da72ec7666e4c162a5361378c62be76f1e0c6395cb99b7f"
+    },
+    {
+      "card_id": "V01-delivery-B2",
+      "sha256": "6c79a4e956e410f388bac42995c2cf33cbda4d582996560a14818020c5797438"
+    },
+    {
+      "card_id": "V01-delivery-B3",
+      "sha256": "25b1cd15dfc55e9da8056f1a8dbf8bb08a134051df70a8d9adb8728a33ed5e32"
+    },
+    {
+      "card_id": "V01-delivery-B4",
+      "sha256": "daa1299f0403d818ff22bdd45ba09ef34a5b044fa5baf17d4dffc8500527049c"
+    },
+    {
+      "card_id": "V01-return-A1",
+      "sha256": "3070a3ffeb0d830ee56d87972c22b3c79995b24fc507874bdd6a3574c1a3249a"
+    },
+    {
+      "card_id": "V01-return-A2",
+      "sha256": "b5cc95ca1f47fb83792f237c8a77c636abfa506ce1a71fbee444daa2f8ecb53e"
+    },
+    {
+      "card_id": "V01-return-A3",
+      "sha256": "d370ffd910339cff5f9ac342f7d4cffc13e659862e8f382a8d7d32140e5ec4a2"
+    },
+    {
+      "card_id": "V01-return-A4",
+      "sha256": "f7691cd4813a67ffc05252fb60ba932890a444838b8dc1d1fd09dd4b663b6ac2"
+    },
+    {
+      "card_id": "V01-return-B1",
+      "sha256": "997c344374920e9a77e0c1657106c5040b108ca8add3e9a99af48f378294a23d"
+    },
+    {
+      "card_id": "V01-return-B2",
+      "sha256": "8a98c1f2b87b04bc8935b890ad824dfe73fa310f6d41440e5c8a7fdfacc6d50a"
+    },
+    {
+      "card_id": "V01-return-B3",
+      "sha256": "16b261391324faca5712a1114228e020922cd5b7d2d1b206a373e1df1fa76d71"
+    },
+    {
+      "card_id": "V01-return-B4",
+      "sha256": "e14f4400ce3d94645252f48b0533bbd7755ac21f3b797e70558d249155fd0552"
+    },
+    {
+      "card_id": "V01-product-A1",
+      "sha256": "24827716cb797dc25fb8e6c968c9c3a8a0d39dcc4b4b907512800d4a5be752ae"
+    },
+    {
+      "card_id": "V01-product-A2",
+      "sha256": "3f1f6821a8ad0f6932e526fbc32b91faff30a382edfb187ce0a5a02d3fb8f532"
+    },
+    {
+      "card_id": "V01-product-A3",
+      "sha256": "41c3834982ce28a1d91c03b4d757ac7b798133823fabecbddde1b1721bdbccdb"
+    },
+    {
+      "card_id": "V01-product-A4",
+      "sha256": "3a73fe7764200a1331e47ff38225fd03de0b4bdd83361f563d5a4c9a57d5da17"
+    },
+    {
+      "card_id": "V01-product-B1",
+      "sha256": "fd14c5d47b11db625b678deac05649d4b826cca813cdc15dc2a8ee5bf3b3ee59"
+    },
+    {
+      "card_id": "V01-product-B2",
+      "sha256": "5f42e93e8b8abc91a8ef246f0522f5458b12ffcc21414289fa05990eb65bea47"
+    },
+    {
+      "card_id": "V01-product-B3",
+      "sha256": "26c0ee8deef78141dd669cd98d845c8262ea9918661f26d99cd96525391b3b0e"
+    },
+    {
+      "card_id": "V01-product-B4",
+      "sha256": "82f0421cba49047c35413bbff37b0bd19f1df44f1f3c478a1e05137ebaea5155"
+    }
+  ],
+  "config": {
+    "normalization": "NFKC, lowercase, ё->е, punctuation->space, collapse spaces",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 1,
+    "sublinear_tf": true,
+    "C": 1.0,
+    "max_iter": 2000,
+    "random_state": 42
+  },
+  "fingerprint": "2e55eab2fb73a64b30a852fbd6d69bff6c5565cb8ce9bd91529f72fc08b0a641"
+}

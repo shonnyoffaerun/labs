@@ -1,0 +1,23 @@
+{
+  "dataset_fingerprint": "2e55eab2fb73a64b30a852fbd6d69bff6c5565cb8ce9bd91529f72fc08b0a641",
+  "config": {
+    "normalization": "NFKC, lowercase, ё->е, punctuation->space, collapse spaces",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 1,
+    "sublinear_tf": true,
+    "C": 1.0,
+    "max_iter": 2000,
+    "random_state": 42
+  },
+  "python": "3.14.8 (main, Oct 13 2026, 10:33:10) [GCC 16.2.1 20260810]",
+  "vosk_model": "vosk-model-small-ru-0.22",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "vosk": "0.3.45"
+  }
+}

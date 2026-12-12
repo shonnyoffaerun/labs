@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+models/
+*.zip
+ЛР4_пост_в_чат.md
+DANIIL_HANDOFF.md
+tests/
+ann/
