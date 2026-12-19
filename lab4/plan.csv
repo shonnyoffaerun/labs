@@ -1,4 +1,4 @@
-card_id,wav_path,label,split,speaker_id,transcript_manual
+﻿card_id,wav_path,label,split,speaker_id,transcript_manual
 V01-delivery-A1,audio/V01-delivery-A1.wav,delivery,train,S01,
 V01-delivery-A2,audio/V01-delivery-A2.wav,delivery,train,S01,
 V01-delivery-A3,audio/V01-delivery-A3.wav,delivery,train,S01,
